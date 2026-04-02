@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse popular games from all genres and eras">
+    <title>Popular Games - GameVault</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Game<span class="gold">Vault</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="origins.html" class="nav-link">Origins</a></li>
+                <li><a href="games.html" class="nav-link active">Popular Games</a></li>
+                <li><a href="mechanics.html" class="nav-link">Mechanics</a></li>
+                <li><a href="developers.html" class="nav-link">Developers</a></li>
+                <li><a href="technology.html" class="nav-link">Technology</a></li>
+                <li><a href="culture.html" class="nav-link">Culture</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+            </ul>
+            <div class="nav-search">
+                <input type="text" placeholder="Search games..." class="search-input" id="searchInput">
+                <button class="search-btn" id="searchBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Popular Games</h1>
+            <p class="page-subtitle">Discover the greatest games of all time across all genres and platforms</p>
+        </div>
+    </header>
+
+    <!-- Filter Section -->
+    <section class="section filter-section">
+        <div class="container">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label>Genre</label>
+                    <select class="filter-select" id="genreFilter">
+                        <option value="all">All Genres</option>
+                        <option value="action">Action/Adventure</option>
+                        <option value="rpg">RPG</option>
+                        <option value="strategy">Strategy</option>
+                        <option value="fps">FPS</option>
+                        <option value="indie">Indie</option>
+                        <option value="simulation">Simulation</option>
+                        <option value="sports">Sports/Racing</option>
+                        <option value="puzzle">Puzzle</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Platform</label>
+                    <select class="filter-select" id="platformFilter">
+                        <option value="all">All Platforms</option>
+                        <option value="pc">PC</option>
+                        <option value="playstation">PlayStation</option>
+                        <option value="xbox">Xbox</option>
+                        <option value="nintendo">Nintendo</option>
+                        <option value="mobile">Mobile</option>
+                        <option value="arcade">Arcade</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Decade</label>
+                    <select class="filter-select" id="decadeFilter">
+                        <option value="all">All Decades</option>
+                        <option value="1970s">1970s</option>
+                        <option value="1980s">1980s</option>
+                        <option value="1990s">1990s</option>
+                        <option value="2000s">2000s</option>
+                        <option value="2010s">2010s</option>
+                        <option value="2020s">2020s</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Sort By</label>
+                    <select class="filter-select" id="sortFilter">
+                        <option value="rating">Highest Rated</option>
+                        <option value="release">Release Date</option>
+                        <option value="popularity">Popularity</option>
+                        <option value="alpha">A-Z</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Grid -->
+    <section class="section games-section">
+        <div class="container">
+            <div class="games-grid">
+                <!-- Game Card 1 -->
+                <div class="game-card" data-genre="rpg" data-platform="pc,playstation,xbox" data-decade="2010s" data-rating="10">
+                    <div class="game-card-image">
+                        <div class="placeholder-game-cover" style="background: linear-gradient(135deg, #1a472a, #2d5a3d);">
+                            <span>Witcher 3</span>
+                        </div>
+                        <div class="game-card-overlay">
+                            <button class="game-card-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>The Witcher 3: Wild Hunt</h3>
+                        <p class="game-card-meta">2015 • CD Projekt Red</p>
+                        <div class="game-card-tags">
+                            <span class="game-tag">RPG</span>
+                            <span class="game-tag">Open World</span>
+                        </div>
+                        <div class="game-card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-value">10/10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 2 -->
+                <div class="game-card" data-genre="action" data-platform="nintendo" data-decade="1980s" data-rating="10">
+                    <div class="game-card-image">
+                        <div class="placeholder-game-cover" style="background: linear-gradient(135deg, #c41e3a, #e53935);">
+                            <span>Super Mario Bros</span>
+                        </div>
+                        <div class="game-card-overlay">
+                            <button class="game-card-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Super Mario Bros.</h3>
+                        <p class="game-card-meta">1985 • Nintendo</p>
+                        <div class="game-card-tags">
+                            <span class="game-tag">Platformer</span>
+                            <span class="game-tag">Classic</span>
+                        </div>
+                        <div class="game-card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-value">10/10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 3 -->
+                <div class="game-card" data-genre="action" data-platform="pc,playstation,xbox" data-decade="2010s" data-rating="9.8">
+                    <div class="game-card-image">
+                        <div class="placeholder-game-cover" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">
+                            <span>God of War</span>
+                        </div>
+                        <div class="game-card-overlay">
+                            <button class="game-card-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>God of War</h3>
+                        <p class="game-card-meta">2018 • Santa Monica Studio</p>
+                        <div class="game-card-tags">
+                            <span class="game-tag">Action</span>
+                            <span class="game-tag">Adventure</span>
+                        </div>
+                        <div class="game-card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-value">9.8/10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 4 -->
+                <div class="game-card" data-genre="rpg" data-platform="pc,xbox" data-decade="2020s" data-rating="9.7">
+                    <div class="game-card-image">
+                        <div class="placeholder-game-cover" style="background: linear-gradient(135deg, #4a1942, #6b2d5c);">
+                            <span>Baldur's Gate 3</span>
+                        </div>
+                        <div class="game-card-overlay">
+                            <button class="game-card-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Baldur's Gate 3</h3>
+                        <p class="game-card-meta">2023 • Larian Studios</p>
+                        <div class="game-card-tags">
+                            <span class="game-tag">RPG</span>
+                            <span class="game-tag">D&D</span>
+                        </div>
+                        <div class="game-card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-value">9.7/10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 5 -->
+                <div class="game-card" data-genre="indie" data-platform="pc,nintendo,mobile" data-decade="2010s" data-rating="9.5">
+                    <div class="game-card-image">
+                        <div class="placeholder-game-cover" style="background: linear-gradient(135deg, #8b4513, #a0522d);">
+                            <span>Minecraft</span>
+                        </div>
+                        <div class="game-card-overlay">
+                            <button class="game-card-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Minecraft</h3>
+                        <p class="game-card-meta">2011 • Mojang</p>
+                        <div class="game-card-tags">
+                            <span class="game-tag">Sandbox</span>
+                            <span class="game-tag">Survival</span>
+                        </div>
+                        <div class="game-card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-value">9.5/10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 6 -->
+                <div class="game-card" data-genre="fps" data-platform="pc,xbox" data-decade="2000s" data-rating="9.8">
+                    <div class="game-card-image">
+                        <div class="placeholder-game-cover" style="background: linear-gradient(135deg, #2d4a2d, #3d5a3d);">
+                            <span>Halo 3</span>
+                        </div>
+                        <div class="game-card-overlay">
+                            <button class="game-card-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Halo 3</h3>
+                        <p class="game-card-meta">2007 • Bungie</p>
+                        <div class="game-card-tags">
+                            <span class="game-tag">FPS</span>
+                            <span class="game-tag">Multiplayer</span>
+                        </div>
+                        <div class="game-card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-value">9.8/10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 7 -->
+                <div class="game-card" data-genre="rpg" data-platform="pc,playstation" data-decade="2020s" data-rating="9.6">
+                    <div class="game-card-image">
+                        <div class="placeholder-game-cover" style="background: linear-gradient(135deg, #c9a227, #d4af37);">
+                            <span>Elden Ring</span>
+                        </div>
+                        <div class="game-card-overlay">
+                            <button class="game-card-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Elden Ring</h3>
+                        <p class="game-card-meta">2022 • FromSoftware</p>
+                        <div class="game-card-tags">
+                            <span class="game-tag">Souls-like</span>
+                            <span class="game-tag">Open World</span>
+                        </div>
+                        <div class="game-card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-value">9.6/10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 8 -->
+                <div class="game-card" data-genre="action" data-platform="nintendo" data-decade="1990s" data-rating="9.9">
+                    <div class="game-card-image">
+                        <div class="placeholder-game-cover" style="background: linear-gradient(135deg, #1e3a5f, #2d4a7f);">
+                            <span>Ocarina of Time</span>
+                        </div>
+                        <div class="game-card-overlay">
+                            <button class="game-card-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>The Legend of Zelda: Ocarina of Time</h3>
+                        <p class="game-card-meta">1998 • Nintendo</p>
+                        <div class="game-card-tags">
+                            <span class="game-tag">Adventure</span>
+                            <span class="game-tag">3D</span>
+                        </div>
+                        <div class="game-card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-value">9.9/10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 9 -->
+                <div class="game-card" data-genre="fps" data-platform="pc" data-decade="1990s" data-rating="9.7">
+                    <div class="game-card-image">
+                        <div class="placeholder-game-cover" style="background: linear-gradient(135deg, #4a1919, #6b2d2d);">
+                            <span>Doom</span>
+                        </div>
+                        <div class="game-card-overlay">
+                            <button class="game-card-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Doom</h3>
+                        <p class="game-card-meta">1993 • id Software</p>
+                        <div class="game-card-tags">
+                            <span class="game-tag">FPS</span>
+                            <span class="game-tag">Classic</span>
+                        </div>
+                        <div class="game-card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-value">9.7/10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 10 -->
+                <div class="game-card" data-genre="strategy" data-platform="pc" data-decade="2000s" data-rating="9.5">
+                    <div class="game-card-image">
+                        <div class="placeholder-game-cover" style="background: linear-gradient(135deg, #1a3a1a, #2d5a2d);">
+                            <span>StarCraft II</span>
+                        </div>
+                        <div class="game-card-overlay">
+                            <button class="game-card-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>StarCraft II</h3>
+                        <p class="game-card-meta">2010 • Blizzard</p>
+                        <div class="game-card-tags">
+                            <span class="game-tag">RTS</span>
+                            <span class="game-tag">Esports</span>
+                        </div>
+                        <div class="game-card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-value">9.5/10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 11 -->
+                <div class="game-card" data-genre="indie" data-platform="pc,nintendo" data-decade="2010s" data-rating="9.4">
+                    <div class="game-card-image">
+                        <div class="placeholder-game-cover" style="background: linear-gradient(135deg, #ff6b6b, #ee5a5a);">
+                            <span>Hades</span>
+                        </div>
+                        <div class="game-card-overlay">
+                            <button class="game-card-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Hades</h3>
+                        <p class="game-card-meta">2020 • Supergiant Games</p>
+                        <div class="game-card-tags">
+                            <span class="game-tag">Roguelike</span>
+                            <span class="game-tag">Indie</span>
+                        </div>
+                        <div class="game-card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-value">9.4/10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 12 -->
+                <div class="game-card" data-genre="rpg" data-platform="pc,playstation" data-decade="2000s" data-rating="9.6">
+                    <div class="game-card-image">
+                        <div class="placeholder-game-cover" style="background: linear-gradient(135deg, #3a1a4a, #5a2d6b);">
+                            <span>Mass Effect 2</span>
+                        </div>
+                        <div class="game-card-overlay">
+                            <button class="game-card-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Mass Effect 2</h3>
+                        <p class="game-card-meta">2010 • BioWare</p>
+                        <div class="game-card-tags">
+                            <span class="game-tag">RPG</span>
+                            <span class="game-tag">Sci-Fi</span>
+                        </div>
+                        <div class="game-card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-value">9.6/10</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-text">Game<span class="gold">Vault</span></span>
+                    </a>
+                    <p class="footer-description">
+                        The ultimate digital games encyclopedia. Exploring the history, 
+                        mechanics, and culture of gaming since 2026.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="origins.html">Origins</a></li>
+                        <li><a href="games.html">Popular Games</a></li>
+                        <li><a href="mechanics.html">Game Mechanics</a></li>
+                        <li><a href="developers.html">Developers</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="culture.html">Culture</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">Timeline</a></li>
+                        <li><a href="#">Glossary</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GameVault. All rights reserved. Made with ❤️ for gamers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="fabs">
+        <a href="mechanics.html" class="fab fab-random" title="Explore Mechanics">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+            </svg>
+        </a>
+        <a href="origins.html" class="fab fab-nav" title="View Origins">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+        </a>
+        <button class="fab fab-top" id="fabTop" title="Back to top">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+            </svg>
+        </button>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

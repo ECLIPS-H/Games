@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Ultimate Digital Games Encyclopedia - Explore origins, popular games, and game mechanics">
+    <title>GameVault - Digital Games Encyclopedia</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Game<span class="gold">Vault</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="origins.html" class="nav-link">Origins</a></li>
+                <li><a href="games.html" class="nav-link">Popular Games</a></li>
+                <li><a href="mechanics.html" class="nav-link">Mechanics</a></li>
+                <li><a href="developers.html" class="nav-link">Developers</a></li>
+                <li><a href="technology.html" class="nav-link">Technology</a></li>
+                <li><a href="culture.html" class="nav-link">Culture</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+            </ul>
+            <div class="nav-search">
+                <input type="text" placeholder="Search games..." class="search-input" id="searchInput">
+                <button class="search-btn" id="searchBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">The Ultimate</span>
+                <span class="title-line gold-text">Digital Games</span>
+                <span class="title-line">Encyclopedia</span>
+            </h1>
+            <p class="hero-subtitle">Discover the origins, evolution, and stories behind your favorite games</p>
+            <div class="hero-cta">
+                <a href="origins.html" class="btn btn-primary">Explore Origins</a>
+                <a href="games.html" class="btn btn-outline">Browse Games</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </header>
+
+    <!-- Quick Navigation Cards -->
+    <section class="section nav-cards-section">
+        <div class="container">
+            <h2 class="section-title">Explore Our Collection</h2>
+            <div class="nav-cards-grid">
+                <a href="origins.html" class="nav-card">
+                    <div class="card-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3>Origins</h3>
+                    <p>Journey through gaming history from 1958 to present</p>
+                </a>
+                <a href="games.html" class="nav-card">
+                    <div class="card-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path>
+                            <path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3>Popular Games</h3>
+                    <p>Discover the greatest games of all time</p>
+                </a>
+                <a href="mechanics.html" class="nav-card">
+                    <div class="card-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                            <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                    </div>
+                    <h3>Game Mechanics</h3>
+                    <p>Understand the systems that power your favorite games</p>
+                </a>
+                <a href="developers.html" class="nav-card">
+                    <div class="card-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                    </div>
+                    <h3>Developers</h3>
+                    <p>Meet the studios and creators behind the magic</p>
+                </a>
+                <a href="technology.html" class="nav-card">
+                    <div class="card-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3>Technology</h3>
+                    <p>Explore engines, graphics, and gaming tech</p>
+                </a>
+                <a href="culture.html" class="nav-card">
+                    <div class="card-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                    </div>
+                    <h3>Culture</h3>
+                    <p>Dive into esports, streaming, and gaming communities</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game of the Day -->
+    <section class="section game-of-day">
+        <div class="container">
+            <div class="game-of-day-card">
+                <div class="game-of-day-badge">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                    </svg>
+                    <span>Game of the Day</span>
+                </div>
+                <div class="game-of-day-content">
+                    <div class="game-of-day-image">
+                        <div class="placeholder-game-art">
+                            <span>The Witcher 3</span>
+                        </div>
+                    </div>
+                    <div class="game-of-day-info">
+                        <h2>The Witcher 3: Wild Hunt</h2>
+                        <p class="game-meta">2015 • CD Projekt Red • RPG</p>
+                        <div class="game-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-score">10/10</span>
+                        </div>
+                        <p class="game-description">
+                            An open-world masterpiece that redefined what RPGs could be. Follow Geralt of Rivia 
+                            in his quest to find his adopted daughter while navigating a war-torn fantasy world 
+                            filled with moral choices that truly matter.
+                        </p>
+                        <h4>Why It Matters</h4>
+                        <ul class="why-it-matters">
+                            <li>Pioneered meaningful choice-driven narratives</li>
+                            <li>Set new standards for open-world quest design</li>
+                            <li>Proved DLCs could be substantial and worthwhile</li>
+                        </ul>
+                        <a href="games.html" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Articles -->
+    <section class="section featured-articles">
+        <div class="container">
+            <h2 class="section-title">Featured Articles</h2>
+            <div class="articles-grid">
+                <article class="article-card featured">
+                    <div class="article-image">
+                        <div class="placeholder-article" style="background: linear-gradient(135deg, #6b4c9a, #8b6bba);">
+                            <span>The Evolution of RPGs</span>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Origins</span>
+                        <h3>The Evolution of Role-Playing Games: From Tabletop to Digital</h3>
+                        <p class="article-excerpt">
+                            Trace the fascinating journey of RPGs from Dungeons & Dragons sessions 
+                            to modern masterpieces like Baldur's Gate 3 and Elden Ring.
+                        </p>
+                        <div class="article-meta">
+                            <span class="read-time">12 min read</span>
+                            <span class="article-date">April 1, 2026</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="placeholder-article" style="background: linear-gradient(135deg, #d4af37, #f4cf57);">
+                            <span style="color: #0a0a0f;">Battle Royale Origins</span>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Mechanics</span>
+                        <h3>How Battle Royale Conquered Gaming</h3>
+                        <p class="article-excerpt">
+                            From a Japanese horror film to ARMA mods to global phenomenon. 
+                            The untold story of battle royale's rise.
+                        </p>
+                        <div class="article-meta">
+                            <span class="read-time">8 min read</span>
+                            <span class="article-date">March 30, 2026</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="placeholder-article" style="background: linear-gradient(135deg, #1a1a25, #6b4c9a);">
+                            <span>Health Bars History</span>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Mechanics</span>
+                        <h3>The Humble Health Bar: A Visual History</h3>
+                        <p class="article-excerpt">
+                            Before health bars, how did players know they were dying? 
+                            Explore the evolution of this essential UI element.
+                        </p>
+                        <div class="article-meta">
+                            <span class="read-time">6 min read</span>
+                            <span class="article-date">March 28, 2026</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="view-all-container">
+                <a href="blog.html" class="btn btn-outline">View All Articles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section newsletter">
+        <div class="container">
+            <div class="newsletter-card">
+                <div class="newsletter-content">
+                    <h2>Join the GameVault Community</h2>
+                    <p>Get weekly deep dives, exclusive content, and gaming history delivered to your inbox</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" class="newsletter-input" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                    <p class="newsletter-note">Join 50,000+ gaming enthusiasts • No spam, unsubscribe anytime</p>
+                </div>
+                <div class="newsletter-decoration">
+                    <div class="floating-game-icons">
+                        <div class="floating-icon" style="--delay: 0s;">🎮</div>
+                        <div class="floating-icon" style="--delay: 1s;">🕹️</div>
+                        <div class="floating-icon" style="--delay: 2s;">🎯</div>
+                        <div class="floating-icon" style="--delay: 3s;">⭐</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-text">Game<span class="gold">Vault</span></span>
+                    </a>
+                    <p class="footer-description">
+                        The ultimate digital games encyclopedia. Exploring the history, 
+                        mechanics, and culture of gaming since 2026.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="origins.html">Origins</a></li>
+                        <li><a href="games.html">Popular Games</a></li>
+                        <li><a href="mechanics.html">Game Mechanics</a></li>
+                        <li><a href="developers.html">Developers</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="culture.html">Culture</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">Timeline</a></li>
+                        <li><a href="#">Glossary</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GameVault. All rights reserved. Made with ❤️ for gamers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="fabs">
+        <button class="fab fab-random" id="fabRandom" title="Discover something new">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                <path d="M9 9.563V9a3 3 0 015.122-2.122M15 14.437V15a3 3 0 01-5.122 2.122"></path>
+                <circle cx="12" cy="12" r="2"></circle>
+            </svg>
+        </button>
+        <button class="fab fab-nav" id="fabNav" title="Quick navigation">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+        </button>
+        <button class="fab fab-top" id="fabTop" title="Back to top">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Quick Nav Modal -->
+    <div class="modal-overlay" id="quickNavModal">
+        <div class="modal quick-nav">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h3>Quick Navigation</h3>
+            <div class="quick-nav-grid">
+                <a href="origins.html" class="quick-nav-item">
+                    <span class="quick-nav-icon">📜</span>
+                    <span>Origins</span>
+                </a>
+                <a href="games.html" class="quick-nav-item">
+                    <span class="quick-nav-icon">🎮</span>
+                    <span>Popular Games</span>
+                </a>
+                <a href="mechanics.html" class="quick-nav-item">
+                    <span class="quick-nav-icon">⚙️</span>
+                    <span>Mechanics</span>
+                </a>
+                <a href="developers.html" class="quick-nav-item">
+                    <span class="quick-nav-icon">👥</span>
+                    <span>Developers</span>
+                </a>
+                <a href="technology.html" class="quick-nav-item">
+                    <span class="quick-nav-icon">💻</span>
+                    <span>Technology</span>
+                </a>
+                <a href="culture.html" class="quick-nav-item">
+                    <span class="quick-nav-icon">🏆</span>
+                    <span>Culture</span>
+                </a>
+                <a href="blog.html" class="quick-nav-item">
+                    <span class="quick-nav-icon">📝</span>
+                    <span>Blog</span>
+                </a>
+                <a href="#" class="quick-nav-item">
+                    <span class="quick-nav-icon">🎲</span>
+                    <span>Random Game</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

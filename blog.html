@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read articles, deep dives, and retrospectives about gaming">
+    <title>Blog - GameVault</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Game<span class="gold">Vault</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="origins.html" class="nav-link">Origins</a></li>
+                <li><a href="games.html" class="nav-link">Popular Games</a></li>
+                <li><a href="mechanics.html" class="nav-link">Mechanics</a></li>
+                <li><a href="developers.html" class="nav-link">Developers</a></li>
+                <li><a href="technology.html" class="nav-link">Technology</a></li>
+                <li><a href="culture.html" class="nav-link">Culture</a></li>
+                <li><a href="blog.html" class="nav-link active">Blog</a></li>
+            </ul>
+            <div class="nav-search">
+                <input type="text" placeholder="Search articles..." class="search-input" id="searchInput">
+                <button class="search-btn" id="searchBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">GameVault Blog</h1>
+            <p class="page-subtitle">Deep dives, retrospectives, and analysis of gaming's greatest stories</p>
+        </div>
+    </header>
+
+    <section class="section blog-section">
+        <div class="container">
+            <div class="blog-filters">
+                <button class="blog-filter active" data-filter="all">All Articles</button>
+                <button class="blog-filter" data-filter="deep-dive">Deep Dives</button>
+                <button class="blog-filter" data-filter="retrospective">Retrospectives</button>
+                <button class="blog-filter" data-filter="analysis">Analysis</button>
+                <button class="blog-filter" data-filter="opinion">Opinion</button>
+            </div>
+
+            <div class="blog-grid">
+                <article class="blog-card featured" data-category="deep-dive">
+                    <div class="blog-image">
+                        <div class="placeholder-blog" style="background: linear-gradient(135deg, #6b4c9a, #8b6bba);">
+                            <span>The Evolution of RPGs</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Deep Dive</span>
+                        <h2>The Evolution of Role-Playing Games: From Tabletop to Digital</h2>
+                        <p class="blog-excerpt">
+                            Trace the fascinating journey of RPGs from Dungeons & Dragons sessions in basements 
+                            to modern masterpieces like Baldur's Gate 3 and Elden Ring. How did dice rolls 
+                            become action bars, and why do we still crave the same experiences?
+                        </p>
+                        <div class="blog-meta">
+                            <span class="author">By Alex Chen</span>
+                            <span class="read-time">12 min read</span>
+                            <span class="date">April 1, 2026</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="retrospective">
+                    <div class="blog-image">
+                        <div class="placeholder-blog" style="background: linear-gradient(135deg, #d4af37, #f4cf57);">
+                            <span style="color: #0a0a0f;">Pac-Man at 45</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Retrospective</span>
+                        <h2>Pac-Man at 45: How a Yellow Circle Conquered the World</h2>
+                        <p class="blog-excerpt">
+                            The story of gaming's most recognizable icon and its creator Toru Iwatani.
+                        </p>
+                        <div class="blog-meta">
+                            <span class="author">By Sarah Kim</span>
+                            <span class="read-time">8 min read</span>
+                            <span class="date">March 30, 2026</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="analysis">
+                    <div class="blog-image">
+                        <div class="placeholder-blog" style="background: linear-gradient(135deg, #1a1a25, #6b4c9a);">
+                            <span>Battle Royale Analysis</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Analysis</span>
+                        <h2>How Battle Royale Conquered Gaming</h2>
+                        <p class="blog-excerpt">
+                            From a Japanese horror film to ARMA mods to global phenomenon.
+                        </p>
+                        <div class="blog-meta">
+                            <span class="author">By Mike Torres</span>
+                            <span class="read-time">10 min read</span>
+                            <span class="date">March 28, 2026</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="deep-dive">
+                    <div class="blog-image">
+                        <div class="placeholder-blog" style="background: linear-gradient(135deg, #2d4a3d, #3d5a4d);">
+                            <span>Health Bars History</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Deep Dive</span>
+                        <h2>The Humble Health Bar: A Visual History</h2>
+                        <p class="blog-excerpt">
+                            Before health bars, how did players know they were dying?
+                        </p>
+                        <div class="blog-meta">
+                            <span class="author">By Emma Wilson</span>
+                            <span class="read-time">6 min read</span>
+                            <span class="date">March 25, 2026</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="opinion">
+                    <div class="blog-image">
+                        <div class="placeholder-blog" style="background: linear-gradient(135deg, #4a1942, #6b2d5c);">
+                            <span>Difficulty Debate</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Opinion</span>
+                        <h2>The Difficulty Debate: Why Easy Modes Matter</h2>
+                        <p class="blog-excerpt">
+                            Examining the ongoing conversation about accessibility in gaming.
+                        </p>
+                        <div class="blog-meta">
+                            <span class="author">By James Park</span>
+                            <span class="read-time">7 min read</span>
+                            <span class="date">March 22, 2026</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="retrospective">
+                    <div class="blog-image">
+                        <div class="placeholder-blog" style="background: linear-gradient(135deg, #1e3a5f, #2d4a7f);">
+                            <span>Ocarina Legacy</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Retrospective</span>
+                        <h2>Ocarina of Time: 25 Years of the Greatest Game Ever Made</h2>
+                        <p class="blog-excerpt">
+                            How Nintendo's N64 masterpiece continues to influence game design today.
+                        </p>
+                        <div class="blog-meta">
+                            <span class="author">By Lisa Chang</span>
+                            <span class="read-time">15 min read</span>
+                            <span class="date">March 20, 2026</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="analysis">
+                    <div class="blog-image">
+                        <div class="placeholder-blog" style="background: linear-gradient(135deg, #5a2d2d, #7a3d3d);">
+                            <span>Indie Revolution</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Analysis</span>
+                        <h2>The Indie Revolution: How Small Teams Changed Gaming</h2>
+                        <p class="blog-excerpt">
+                            From Braid to Hades, independent developers have reshaped the industry.
+                        </p>
+                        <div class="blog-meta">
+                            <span class="author">By David Lee</span>
+                            <span class="read-time">11 min read</span>
+                            <span class="date">March 18, 2026</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="deep-dive">
+                    <div class="blog-image">
+                        <div class="placeholder-blog" style="background: linear-gradient(135deg, #3a1a1a, #5a2d2d);">
+                            <span>Speedrunning History</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Deep Dive</span>
+                        <h2>Any% Speedrun: The History and Culture of Speedrunning</h2>
+                        <p class="blog-excerpt">
+                            How players turned games into competitive time trials and created new art forms.
+                        </p>
+                        <div class="blog-meta">
+                            <span class="author">By Ryan Martinez</span>
+                            <span class="read-time">9 min read</span>
+                            <span class="date">March 15, 2026</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-text">Game<span class="gold">Vault</span></span>
+                    </a>
+                    <p class="footer-description">
+                        The ultimate digital games encyclopedia. Exploring the history, 
+                        mechanics, and culture of gaming since 2026.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="origins.html">Origins</a></li>
+                        <li><a href="games.html">Popular Games</a></li>
+                        <li><a href="mechanics.html">Game Mechanics</a></li>
+                        <li><a href="developers.html">Developers</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="culture.html">Culture</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">Timeline</a></li>
+                        <li><a href="#">Glossary</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GameVault. All rights reserved. Made with ❤️ for gamers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="fabs">
+        <a href="index.html" class="fab fab-random" title="Go Home">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"></path>
+            </svg>
+        </a>
+        <a href="culture.html" class="fab fab-nav" title="View Culture">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+            </svg>
+        </a>
+        <button class="fab fab-top" id="fabTop" title="Back to top">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+            </svg>
+        </button>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

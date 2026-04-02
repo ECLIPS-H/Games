@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore gaming technology, engines, and graphics evolution">
+    <title>Technology - GameVault</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Game<span class="gold">Vault</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="origins.html" class="nav-link">Origins</a></li>
+                <li><a href="games.html" class="nav-link">Popular Games</a></li>
+                <li><a href="mechanics.html" class="nav-link">Mechanics</a></li>
+                <li><a href="developers.html" class="nav-link">Developers</a></li>
+                <li><a href="technology.html" class="nav-link active">Technology</a></li>
+                <li><a href="culture.html" class="nav-link">Culture</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+            </ul>
+            <div class="nav-search">
+                <input type="text" placeholder="Search tech..." class="search-input" id="searchInput">
+                <button class="search-btn" id="searchBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Gaming Technology</h1>
+            <p class="page-subtitle">Explore engines, graphics, and the tech powering your games</p>
+        </div>
+    </header>
+
+    <section class="section engines-section">
+        <div class="container">
+            <h2 class="section-title">Game Engines</h2>
+            <div class="engines-grid">
+                <div class="engine-card">
+                    <div class="engine-logo" style="background: linear-gradient(135deg, #0e1128, #1a1f3a);">UE</div>
+                    <h3>Unreal Engine</h3>
+                    <p class="engine-company">Epic Games</p>
+                    <p class="engine-description">Industry-leading engine known for stunning graphics. Powers Fortnite, Final Fantasy VII Remake, and countless AAA titles.</p>
+                    <div class="engine-features">
+                        <span class="feature-tag">Ray Tracing</span>
+                        <span class="feature-tag">Nanite</span>
+                        <span class="feature-tag">Lumen</span>
+                        <span class="feature-tag">Blueprints</span>
+                    </div>
+                </div>
+
+                <div class="engine-card">
+                    <div class="engine-logo" style="background: linear-gradient(135deg, #222c37, #3d5a6c);">Unity</div>
+                    <h3>Unity</h3>
+                    <p class="engine-company">Unity Technologies</p>
+                    <p class="engine-description">The most accessible engine for indie developers. Powers Hollow Knight, Among Us, and Ori series.</p>
+                    <div class="engine-features">
+                        <span class="feature-tag">Cross-Platform</span>
+                        <span class="feature-tag">C#</span>
+                        <span class="feature-tag">Asset Store</span>
+                        <span class="feature-tag">2D/3D</span>
+                    </div>
+                </div>
+
+                <div class="engine-card">
+                    <div class="engine-logo" style="background: linear-gradient(135deg, #34495e, #5d6d7e);">Godot</div>
+                    <h3>Godot</h3>
+                    <p class="engine-company">Godot Community</p>
+                    <p class="engine-description">Free, open-source engine gaining popularity. Completely free with no royalties or restrictions.</p>
+                    <div class="engine-features">
+                        <span class="feature-tag">Open Source</span>
+                        <span class="feature-tag">GDScript</span>
+                        <span class="feature-tag">Lightweight</span>
+                        <span class="feature-tag">Free</span>
+                    </div>
+                </div>
+
+                <div class="engine-card">
+                    <div class="engine-logo" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">CryEngine</div>
+                    <h3>CryEngine</h3>
+                    <p class="engine-company">Crytek</p>
+                    <p class="engine-description">Graphics pioneer that pushed PC gaming to its limits. Known for Crysis and stunning visual fidelity.</p>
+                    <div class="engine-features">
+                        <span class="feature-tag">Graphics Focus</span>
+                        <span class="feature-tag">Sandbox</span>
+                        <span class="feature-tag">VR Ready</span>
+                        <span class="feature-tag">C++/Lua</span>
+                    </div>
+                </div>
+
+                <div class="engine-card">
+                    <div class="engine-logo" style="background: linear-gradient(135deg, #2d132c, #4a1942);">RE</div>
+                    <h3>RE Engine</h3>
+                    <p class="engine-company">Capcom</p>
+                    <p class="engine-description">Capcom's internal engine powering Resident Evil, Devil May Cry 5, and Monster Hunter Rise.</p>
+                    <div class="engine-features">
+                        <span class="feature-tag">Photorealism</span>
+                        <span class="feature-tag">Optimized</span>
+                        <span class="feature-tag">Internal</span>
+                    </div>
+                </div>
+
+                <div class="engine-card">
+                    <div class="engine-logo" style="background: linear-gradient(135deg, #1e3a5f, #2d4a7f);">Source</div>
+                    <h3>Source Engine</h3>
+                    <p class="engine-company">Valve</p>
+                    <p class="engine-description">Valve's legendary engine with incredible physics. Powered Half-Life 2, Portal, and Team Fortress 2.</p>
+                    <div class="engine-features">
+                        <span class="feature-tag">Physics</span>
+                        <span class="feature-tag">Modding</span>
+                        <span class="feature-tag">Multiplayer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section graphics-section">
+        <div class="container">
+            <h2 class="section-title">Graphics Evolution</h2>
+            <div class="graphics-timeline">
+                <div class="graphics-era">
+                    <span class="era-year">1970s-80s</span>
+                    <h3>2D Sprites</h3>
+                    <p>Pixels and sprites defined early gaming. From Pong's simple shapes to Super Mario's detailed sprites.</p>
+                </div>
+                <div class="graphics-era">
+                    <span class="era-year">1990s</span>
+                    <h3>Early 3D</h3>
+                    <p>Low-poly models and texture mapping. PlayStation and N64 brought 3D to the masses.</p>
+                </div>
+                <div class="graphics-era">
+                    <span class="era-year">2000s</span>
+                    <h3>HD Era</h3>
+                    <p>Shaders, normal mapping, and high-definition textures. Xbox 360 and PS3 defined a generation.</p>
+                </div>
+                <div class="graphics-era">
+                    <span class="era-year">2010s</span>
+                    <h3>Physically Based</h3>
+                    <p>PBR rendering, dynamic lighting, and post-processing effects became standard.</p>
+                </div>
+                <div class="graphics-era">
+                    <span class="era-year">2020s</span>
+                    <h3>Ray Tracing</h3>
+                    <p>Real-time ray tracing brings cinematic lighting to games. DLSS and upscaling boost performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-text">Game<span class="gold">Vault</span></span>
+                    </a>
+                    <p class="footer-description">
+                        The ultimate digital games encyclopedia. Exploring the history, 
+                        mechanics, and culture of gaming since 2026.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="origins.html">Origins</a></li>
+                        <li><a href="games.html">Popular Games</a></li>
+                        <li><a href="mechanics.html">Game Mechanics</a></li>
+                        <li><a href="developers.html">Developers</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="culture.html">Culture</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">Timeline</a></li>
+                        <li><a href="#">Glossary</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GameVault. All rights reserved. Made with ❤️ for gamers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="fabs">
+        <a href="culture.html" class="fab fab-random" title="View Culture">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+            </svg>
+        </a>
+        <a href="developers.html" class="fab fab-nav" title="View Developers">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+            </svg>
+        </a>
+        <button class="fab fab-top" id="fabTop" title="Back to top">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+            </svg>
+        </button>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
